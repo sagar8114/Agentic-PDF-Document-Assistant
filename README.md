@@ -1,4 +1,4 @@
-# RAGProject-CRAG-pdf-Assistant# 📚 Corrective RAG (CRAG) Document Assistant
+# Agentic AI-pdf-Assistant# 📚 
 
 **Agentic AI System for Hallucination-Free Document Q&A**  
 An advanced, self-correcting Machine Learning pipeline transitioning from a standard RAG script to a fully decoupled, agentic microservices architecture.
